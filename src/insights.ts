@@ -1,4 +1,4 @@
-// Adapted from the SpendSense AI Phase 5 Worker. No infrastructure or provider credentials.
+// SpendSense AI — expense insights and conversational intent routing.
 type ExpenseRow = { description: string; minor: number; currency: string; date: string; category: string };
 type Budget = { currency: string; monthly_minor: number };
 const normalizeDescription=(s:string)=>s.normalize("NFKC").trim().replace(/\s+/g," ").toLowerCase();
